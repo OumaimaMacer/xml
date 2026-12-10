@@ -11,10 +11,9 @@ This Practice explores XML document creation, validation, and transformation usi
 - Ubuntu (WSL), Git & GitHub – Version control
 
 ## Project Files
-| File | Description |
-| `operateur.xml` | XML data |
-| `operateur.dtd` | XML structure and validation |
-| `operateur.xsl` | XML-to-HTML transformation |
+ `operateur.xml` ->  XML data 
+ `operateur.dtd` ->  XML structure and validation 
+ `operateur.xsl` ->  XML-to-HTML transformation 
 
 ## Workflow
 1. Created the DTD to define the XML structure.
