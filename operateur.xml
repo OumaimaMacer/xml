@@ -1,4 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE operateur SYSTEM "operateur.dtd">
 <operateur>
     <client code="1" nom="oumaima">
         <abonnement num="0612" type="GSM" dateAb="2006-1-11">
