@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<operateur>
+    <client code="1" nom="oumaima">
+        <abonnement num="0612" type="GSM" dateAb="2006-1-11">
+            <facture numFact="01" dateFact="2006-2-02" montant="145" reglee="non"/>
+            <facture numFact="02" dateFact="2006-3-03" montant="145" reglee="oui"/>
+            <facture numFact="03" dateFact="2006-4-04" montant="145" reglee="oui"/>
+        </abonnement>
+        <abonnement num="0613" type="FIXE" dateAb="2020-12-10">
+            <facture numFact="101" dateFact="2026-1-12" montant="499" reglee="oui"/>
+            <facture numFact="102" dateFact="2026-2-12" montant="499" reglee="non"/>
+        </abonnement>
+    </client>
+    <client code="2" nom="salma">
+        <abonnement num="0613" dateAb="2025-12-1" type="GSM">
+            <facture numFact="7658" dateFact="2025-2-12" montant="49" reglee="oui"/>
+            <facture numFact="7846" dateFact="2025-3-12" montant="49" reglee="non"/>
+        </abonnement>
+        <abonnement num="0615" dateAb="2006-12-1" type="GSM">
+            <facture numFact="7658" dateFact="2027-2-12" montant="199" reglee="oui"/>
+            <facture numFact="7846" dateFact="2027-3-12" montant="199" reglee="non"/>
+        </abonnement>
+    </client>
+</operateur>
