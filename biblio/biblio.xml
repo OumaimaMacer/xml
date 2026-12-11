@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE biblio SYSTEM "biblio.dtd">
+<biblio>
+    <etudiant code="E1" nom="macer" prenom="oumaima" age="16">
+        <livre id="L1" titre="designing scalable systems" datePret="2024-12-12" rendu="oui"/>
+        <livre id="L2" titre="designing scalable systems" datePret="2024-12-12" rendu="oui"/>
+    </etudiant>
+    <etudiant code="E2" nom="macer" prenom="chaima" age="20">
+        <livre id="L3" titre="introduction to xml" datePret="2024-11-12" rendu="oui"/>
+        <livre id="L4" titre="PHP 8.5" datePret="2026-12-12" rendu="non"/>
+    </etudiant>
+    <etudiant code="E3" nom="nasr" prenom="alia" age="26">
+        <livre id="L5" titre="webservices from A to Z" datePret="2026-11-12" rendu="non"/>
+        <livre id="L6" titre="Systems design interview" datePret="2024-12-12" rendu="oui"/>        
+    </etudiant>
+</biblio>
