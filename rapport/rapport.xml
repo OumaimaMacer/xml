@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE rapport SYSTEM "rapport.dtd">
+<rapport>
+    <mandat num="01" date="10-12-2026" montant="500">
+        <expediteur cin="BL123456" nom="alaoui" prenom="sami" ville="casa"/>
+        <destinataire cin="JH654321" nom="rawi" prenom="rania" ville="rabat"/>
+    </mandat>
+    <mandat num="02" date="11-12-2026" montant="3500">
+        <expediteur cin="BL987456" nom="fifai" prenom="nadia" ville="settat"/>
+        <destinataire cin="JB541287" nom="ouadghiri" prenom="sofia" ville="tanger"/>
+    </mandat>
+    <mandat num="03" date="12-12-2026" montant="500">
+        <expediteur cin="BF123456" nom="alaoui" prenom="sami" ville="casa"/>
+        <destinataire cin="OH365874" nom="rachidi" prenom="fadwa" ville="casa"/>
+    </mandat>
+</rapport>
