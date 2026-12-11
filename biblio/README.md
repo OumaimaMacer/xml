@@ -4,7 +4,7 @@
 This exercise focuses on structuring bibliographic data using XML, defining document rules with DTD, and transforming XML content into HTML using XSLT.
 
 ## TP2 Biblio Results
-![this is Biblio results](biblio/TP-XML-Biblio.png)
+![this is Biblio results](https://github.com/OumaimaMacer/xml/blob/d096237dcb06c7836d9ee52b3ca37a86f98d0d4c/biblio/TP-XML-Biblio.png)
 
 ## TP Files
  `biblio.xml` -> Bibliographic data 
