@@ -5,7 +5,7 @@
 This Practice explores XML, xml schema document creation, validation, and transformation using DTD and XSLT.
 
 ## TP3 Results
-![this is the result of tp2 image](https://github.com/OumaimaMacer/xml/blob/1d22fe384c0140145dc26dbf57e6efd6aa8e2ca8/TP-XML-Operateur.png)
+![this is the result of tp3 image](https://github.com/OumaimaMacer/xml/blob/089bdc13ca3c95300e94fcb885405220d7ffdff2/rapport/TP-XML-Rapport.png)
 
 ## Technologies & Tools
 - XML – Data structure
